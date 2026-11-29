@@ -58,3 +58,4 @@ jobs:
           git add -f o
           git commit -qm "build from $GITHUB_SHA"
           git push -f origin out
+# release 1.6 build
