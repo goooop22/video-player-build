@@ -1,0 +1,3 @@
+snap s-80-rename-folder raw=83834 adb=device
+snap s-81-save-dialog raw=133136 adb=device
+snap s-82-after-pick raw=133136 adb=device

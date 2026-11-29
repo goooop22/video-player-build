@@ -1,0 +1,2 @@
+--------- beginning of main
+11-29 08:08:12.551  6530  6530 I WZ      : renamedir folder=Alpha dir=/storage/emulated/0/Movies/Alpha vid=Movies/Alpha/

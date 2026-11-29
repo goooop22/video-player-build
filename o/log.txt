@@ -1,0 +1,79 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.9/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors
+> Task :app:generateDebugResValues
+> Task :app:checkDebugAarMetadata
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:mergeDebugResources
+> Task :app:extractDeepLinksDebug
+> Task :app:parseDebugLocalResources
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:javaPreCompileDebug
+> Task :app:mergeDebugShaders
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets
+> Task :app:compressDebugAssets
+> Task :app:desugarDebugFileDependencies
+> Task :app:mergeDebugStartupProfile
+> Task :app:mergeDebugJniLibFolders
+> Task :app:checkDebugDuplicateClasses
+> Task :app:mergeDebugNativeLibs NO-SOURCE
+> Task :app:stripDebugDebugSymbols NO-SOURCE
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:mergeLibDexDebug
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:processDebugResources
+> Task :app:mergeExtDexDebug
+> Task :app:compileDebugKotlin
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/Data.kt:188:9 Unreachable code
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/Data.kt:189:9 Unreachable code
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/Data.kt:190:9 Unreachable code
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/FolderActivity.kt:100:47 'onBackPressed(): Unit' is deprecated. Deprecated in Java
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/FolderSel.kt:212:34 'constructor ProgressDialog(Context!)' is deprecated. Deprecated in Java
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/FolderSel.kt:212:34 'ProgressDialog' is deprecated. Deprecated in Java
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/FolderSel.kt:212:56 'setMessage(CharSequence!): Unit' is deprecated. Deprecated in Java
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/Icons.kt:235:21 Variable 'd' is never used
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/MainActivity.kt:241:116 'onBackPressed(): Unit' is deprecated. Deprecated in Java
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/PlayerActivity.kt:385:43 Parameter 'l' is never used, could be renamed to _
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/PlayerActivity.kt:385:49 Parameter 'r' is never used, could be renamed to _
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/PlayerActivity.kt:385:55 Parameter 'ol' is never used, could be renamed to _
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/PlayerActivity.kt:385:63 Parameter 'orr' is never used, could be renamed to _
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/PlayerActivity.kt:623:13 Variable 'audBtn' is never used
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/PlayerActivity.kt:1125:25 Parameter 's' is never used
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/PlayerActivity.kt:1381:39 Parameter 'v' is never used, could be renamed to _
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/PlayerActivity.kt:1421:24 Parameter 's' is never used
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/PlayerActivity.kt:1544:145 'onBackPressed(): Unit' is deprecated. Deprecated in Java
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/QueuePanel.kt:29:13 Lateinit is unnecessary: definitely initialized in constructors
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/Sel.kt:265:30 'constructor ProgressDialog(Context!)' is deprecated. Deprecated in Java
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/Sel.kt:265:30 'ProgressDialog' is deprecated. Deprecated in Java
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/Sel.kt:266:12 'setMessage(CharSequence!): Unit' is deprecated. Deprecated in Java
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/SettingsActivity.kt:28:144 'onBackPressed(): Unit' is deprecated. Deprecated in Java
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/SettingsActivity.kt:219:13 Variable 'd' is never used
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/SettingsActivity.kt:356:21 Variable 'ii' is never used
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/Sources.kt:43:34 Parameter 'body' is never used
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/SubFind.kt:78:29 Variable 'score' initializer is redundant
+w: file:///home/runner/work/video-player-build/video-player-build/app/src/main/java/com/wannoous/player/Theme.kt:69:47 Parameter 'accent' is never used
+
+> Task :app:compileDebugJavaWithJavac NO-SOURCE
+> Task :app:dexBuilderDebug
+> Task :app:mergeDebugGlobalSynthetics
+> Task :app:processDebugJavaRes
+> Task :app:mergeProjectDexDebug
+> Task :app:mergeDebugJavaResource
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1795939397777.json
+
+BUILD SUCCESSFUL in 1m 5s
+35 actionable tasks: 35 executed
